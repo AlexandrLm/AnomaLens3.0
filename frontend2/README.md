@@ -1,74 +1,74 @@
 # AnomaLens Frontend
 
-Этот проект представляет собой фронтенд для системы обнаружения аномалий AnomaLens.
+This is the frontend for the AnomaLens anomaly detection system.
 
-## Технологии
+## Technologies
 
 - React + TypeScript
-- Ant Design - библиотека UI компонентов
-- Vite - сборщик проекта
-- React Router Dom - для маршрутизации
+- Ant Design - UI component library
+- Vite - build tool
+- React Router Dom - routing
 
-## Структура проекта
+## Project structure
 
 ```
 src/
-  ├── assets/       # Статические ресурсы (изображения и т.д.)
-  ├── components/   # Компоненты React
-  │   ├── common/   # Общие компоненты
-  │   └── specific/ # Специфические компоненты
-  ├── hooks/        # Пользовательские хуки React
-  ├── layouts/      # Компоненты макетов
-  ├── pages/        # Компоненты страниц
-  ├── services/     # Сервисы для работы с API
-  ├── types/        # TypeScript типы и интерфейсы
-  └── utils/        # Вспомогательные функции
+  ├── assets/       # Static resources (images, etc.)
+  ├── components/   # React components
+  │   ├── common/   # Shared components
+  │   └── specific/ # Feature-specific components
+  ├── hooks/        # Custom React hooks
+  ├── layouts/      # Layout components
+  ├── pages/        # Page components
+  ├── services/     # API services
+  ├── types/        # TypeScript types and interfaces
+  └── utils/        # Helper functions
 ```
 
-## Основные страницы
+## Main pages
 
-### Страница аномалий (AnomaliesPage)
+### Anomalies page (AnomaliesPage)
 
-Страница для просмотра и управления обнаруженными аномалиями. Функционал:
+Page for viewing and managing detected anomalies:
 
-- Просмотр списка аномалий с пагинацией
-- Фильтрация по дате, оценке, типу детектора
-- Просмотр деталей аномалии
-- Удаление аномалий
-- Получение объяснения от LLM (языковой модели)
-- Ручное создание аномалий (для разработки)
+- Paginated list of anomalies
+- Filtering by date, score and detector type
+- Anomaly details
+- Deleting anomalies
+- Explanations from an LLM (language model)
+- Manual creation of anomalies (for development)
 
-### Панель управления (Dashboard)
+### Dashboard
 
-Главная страница с обзором статистики и ключевых показателей.
+Home page with an overview of statistics and key metrics.
 
-### Многоуровневая система (Multilevel System)
+### Multilevel System
 
-Группа страниц для работы с многоуровневой системой обнаружения аномалий:
-- Статус системы
-- Конфигурация
-- Обучение всех моделей
-- Обнаружение всех аномалий
+Pages for working with the multi-level anomaly detection system:
+- System status
+- Configuration
+- Training all models
+- Detecting all anomalies
 
-### Модели (Single Model)
+### Single Model
 
-Страницы для работы с отдельными моделями:
-- Обучение модели
-- Обнаружение аномалий
+Pages for working with individual models:
+- Model training
+- Anomaly detection
 
-## Запуск проекта
+## Running the project
 
 ```bash
-# Установка зависимостей
+# Install dependencies
 npm install
 
-# Запуск в режиме разработки
+# Start in development mode
 npm run dev
 
-# Сборка для продакшн
+# Production build
 npm run build
 ```
 
-## Дополнительная информация
+## Notes
 
-При разработке дополнительных компонентов и страниц, следуйте установленным стилям и паттернам. Для работы с API используйте сервисы из директории `services/`.
+When adding new components and pages, follow the existing styles and patterns. Use the services in the `services/` directory to work with the API.

@@ -1,188 +1,188 @@
-# AnomaLens 3.0 - Фронтенд
+# AnomaLens 3.0 - Frontend
 
-Фронтенд-приложение для системы обнаружения аномалий AnomaLens 3.0, построенное с использованием React, TypeScript и Material UI 7.
+Frontend application for the AnomaLens 3.0 anomaly detection system, built with React, TypeScript and Material UI 7.
 
-## Особенности интерфейса
+## Interface
 
-### Главный интерфейс
-- Современный, отзывчивый интерфейс с использованием Material UI 7
-- Навигационное меню с четкой индикацией текущего раздела
-- Адаптивный дизайн для различных устройств
+### Main interface
+- Modern, responsive interface built with Material UI 7
+- Navigation menu that clearly shows the current section
+- Adaptive design for different devices
 
-### Многоуровневая система обнаружения аномалий
-- Интерактивная страница с визуализацией статуса системы
-- Пошаговый интерфейс с индикацией уровней обученности детекторов
-- Вкладки для удобной навигации между компонентами:
-  - Статус системы - визуализация общей готовности и состояния детекторов
-  - Обнаружение аномалий - настройка параметров и запуск детекции
-  - Результаты - подробная статистика по выполненной детекции
+### Multi-level anomaly detection
+- Interactive page that visualizes the system status
+- Step-by-step interface showing which detector levels are trained
+- Tabs for moving between the parts of the system:
+  - System status: overall readiness and the state of each detector
+  - Anomaly detection: parameter setup and detection runs
+  - Results: detailed statistics for completed detection runs
 
-### Форма настройки детекции
-- Интуитивный интерфейс с основными и расширенными настройками
-- Слайдеры для настройки чувствительности системы
-- Информационные подсказки для помощи пользователю
-- Наглядное отображение результатов после выполнения
+### Detection settings form
+- Clear interface with basic and advanced settings
+- Sliders for adjusting the sensitivity of the system
+- Tooltips that help the user
+- Visual summary of the results after a run
 
-### История аномалий
-- Таблица с полной информацией об обнаруженных аномалиях
-- Пагинация для удобного просмотра больших объемов данных
-- Фильтрация и сортировка результатов
+### Anomaly history
+- Table with full information about detected anomalies
+- Pagination for browsing large amounts of data
+- Filtering and sorting of results
 
-## Технологии
+## Technologies
 
-Проект использует следующие основные технологии:
+The project uses the following main technologies:
 - React 19
 - TypeScript
 - Material UI 7
 - React Router 7
-- Vite для сборки проекта
-- Axios для работы с API
+- Vite for building the project
+- Axios for working with the API
 
-## Начало работы
+## Getting started
 
-### Установка
+### Installation
 ```bash
 npm install
 ```
 
-### Разработка
+### Development
 ```bash
 npm run dev
 ```
 
-### Сборка для production
+### Production build
 ```bash
 npm run build
 ```
 
-## Структура проекта
+## Project structure
 
-- `/src` - Исходный код приложения
-  - `/components` - Многоразовые компоненты UI
-  - `/layouts` - Компоненты макета страниц
-  - `/pages` - Страницы приложения
-  - `/services` - Сервисы для работы с API
-  - `/types` - TypeScript типы и интерфейсы
-  - `/theme` - Настройки темы Material UI
+- `/src` - application source code
+  - `/components` - reusable UI components
+  - `/layouts` - page layout components
+  - `/pages` - application pages
+  - `/services` - services for working with the API
+  - `/types` - TypeScript types and interfaces
+  - `/theme` - Material UI theme settings
 
-## Особенности реализации
+## Implementation notes
 
-- Полная поддержка пагинации в API и интерфейсе
-- Современный компонентный подход с использованием React Hooks
-- Типизация всех компонентов и данных с помощью TypeScript
-- Интеграция с REST API AnomaLens 3.0
+- Full pagination support in the API and the interface
+- Modern component approach using React Hooks
+- All components and data are typed with TypeScript
+- Integration with the AnomaLens 3.0 REST API
 
-## Архитектура
+## Architecture
 
-Проект построен с использованием следующих технологий:
+The project is built with the following technologies:
 
-- **React**: Библиотека для построения пользовательских интерфейсов
-- **TypeScript**: Типизированный JavaScript для повышения надежности кода
-- **Vite**: Быстрый инструмент сборки для современных веб-приложений
-- **Material UI**: Библиотека компонентов для создания современного и отзывчивого UI
-- **MUI X Data Grid**: Для отображения табличных данных с пагинацией и фильтрацией
-- **Axios**: Для HTTP-запросов к API бэкенда
+- **React**: library for building user interfaces
+- **TypeScript**: typed JavaScript for more reliable code
+- **Vite**: fast build tool for modern web applications
+- **Material UI**: component library for a modern, responsive UI
+- **MUI X Data Grid**: for tabular data with pagination and filtering
+- **Axios**: for HTTP requests to the backend API
 
-### Структура проекта
+### Project structure
 
 ```
 frontend/
-├── public/              # Статические файлы
-├── src/                 # Исходный код
-│   ├── assets/          # Изображения, иконки и другие статические ресурсы
-│   ├── components/      # Переиспользуемые компоненты
-│   ├── contexts/        # React контексты для управления состоянием
-│   ├── hooks/           # Пользовательские React хуки
-│   ├── layouts/         # Компоненты-макеты страниц
-│   ├── pages/           # Компоненты страниц
-│   ├── services/        # Сервисы для работы с API
-│   ├── theme/           # Настройки темы Material UI
-│   ├── types/           # TypeScript типы и интерфейсы
-│   ├── utils/           # Вспомогательные функции
-│   ├── App.tsx          # Корневой компонент приложения
-│   ├── main.tsx         # Точка входа в приложение
-│   └── index.css        # Глобальные стили
-├── package.json         # Зависимости и скрипты
-└── vite.config.ts       # Конфигурация Vite
+├── public/              # Static files
+├── src/                 # Source code
+│   ├── assets/          # Images, icons and other static resources
+│   ├── components/      # Reusable components
+│   ├── contexts/        # React contexts for state management
+│   ├── hooks/           # Custom React hooks
+│   ├── layouts/         # Page layout components
+│   ├── pages/           # Page components
+│   ├── services/        # Services for working with the API
+│   ├── theme/           # Material UI theme settings
+│   ├── types/           # TypeScript types and interfaces
+│   ├── utils/           # Helper functions
+│   ├── App.tsx          # Root application component
+│   ├── main.tsx         # Application entry point
+│   └── index.css        # Global styles
+├── package.json         # Dependencies and scripts
+└── vite.config.ts       # Vite configuration
 ```
 
-## Ключевые компоненты
+## Key components
 
-### Страницы (pages/)
+### Pages (pages/)
 
-- **ModelOverviewPage**: Обзор моделей детекции аномалий, их статуса и управления ими
-- **AnomalyHistoryPage**: История обнаруженных аномалий с фильтрацией и визуализацией
-- **TaskStatusPage**: Мониторинг выполнения фоновых задач (обучение, детекция)
-- **NotFoundPage**: Страница 404 для ненайденных маршрутов
+- **ModelOverviewPage**: overview of the anomaly detection models, their status and management
+- **AnomalyHistoryPage**: history of detected anomalies with filtering and visualization
+- **TaskStatusPage**: monitoring of background tasks (training, detection)
+- **NotFoundPage**: 404 page for unknown routes
 
-### Компоненты (components/)
+### Components (components/)
 
-- **AnomalyTable**: Таблица для отображения списка аномалий с пагинацией
-- **AnomalyCard**: Карточка для отображения краткой информации об аномалии
-- **AnomalyDetailView**: Детальное представление аномалии с контекстной информацией
-- **AnomalyCharts**: Графики и диаграммы для визуализации аномалий
-- **ModelCard**: Карточка с информацией о модели обнаружения аномалий
-- **ScoreChip**: Компонент для визуализации оценки аномальности
-- **TaskMonitor**: Компонент для отображения статуса задачи
+- **AnomalyTable**: table with a paginated list of anomalies
+- **AnomalyCard**: card with a short summary of an anomaly
+- **AnomalyDetailView**: detailed view of an anomaly with its context
+- **AnomalyCharts**: charts for visualizing anomalies
+- **ModelCard**: card with information about an anomaly detection model
+- **ScoreChip**: visualization of the anomaly score
+- **TaskMonitor**: displays the status of a task
 
-## Интеграция с API
+## API integration
 
-Приложение взаимодействует с бэкендом через REST API. Основные эндпоинты:
+The application talks to the backend through a REST API. Main endpoints:
 
-### 1. Аномалии
+### 1. Anomalies
 
-- `GET /api/anomalies/`: Получение списка аномалий с пагинацией
+- `GET /api/anomalies/`: paginated list of anomalies
   ```typescript
-  // Ответ имеет формат:
+  // Response format:
   {
-    total: number;    // Общее количество записей
-    items: Anomaly[]; // Массив элементов на текущей странице
+    total: number;    // Total number of records
+    items: Anomaly[]; // Items on the current page
   }
   ```
 
-- `GET /api/anomalies/{anomaly_id}`: Получение детальной информации об аномалии
-- `GET /api/anomalies/{anomaly_id}/context`: Получение контекста аномалии (детали заказа)
-- `POST /api/anomalies/train`: Запуск обучения модели
-- `POST /api/anomalies/detect`: Запуск детекции аномалий конкретной моделью
-- `POST /api/anomalies/detect/ensemble`: Запуск детекции аномалий ансамблем моделей
-- `GET /api/anomalies/models/status`: Получение статуса моделей ансамбля
-- `GET /api/anomalies/task_status/{task_id}`: Проверка статуса фоновой задачи
+- `GET /api/anomalies/{anomaly_id}`: details of an anomaly
+- `GET /api/anomalies/{anomaly_id}/context`: context of an anomaly (order details)
+- `POST /api/anomalies/train`: start model training
+- `POST /api/anomalies/detect`: start anomaly detection with a specific model
+- `POST /api/anomalies/detect/ensemble`: start anomaly detection with a model ensemble
+- `GET /api/anomalies/models/status`: status of the ensemble models
+- `GET /api/anomalies/task_status/{task_id}`: status of a background task
 
-### 2. Многоуровневая система
+### 2. Multi-level system
 
-- `GET /api/multilevel/status`: Получение статуса обученности многоуровневой системы
-- `GET /api/multilevel/config`: Получение текущей конфигурации многоуровневой системы
-- `POST /api/multilevel/config`: Обновление конфигурации многоуровневой системы
-- `POST /api/multilevel/train`: Запуск обучения многоуровневой системы
-- `POST /api/multilevel/detect`: Запуск детекции аномалий многоуровневой системой
-- `GET /api/multilevel/available-detectors`: Получение списка доступных типов детекторов
+- `GET /api/multilevel/status`: training status of the multi-level system
+- `GET /api/multilevel/config`: current configuration of the multi-level system
+- `POST /api/multilevel/config`: update the configuration of the multi-level system
+- `POST /api/multilevel/train`: start training the multi-level system
+- `POST /api/multilevel/detect`: start anomaly detection with the multi-level system
+- `GET /api/multilevel/available-detectors`: list of available detector types
 
-### Работа с пагинацией
+### Working with pagination
 
-Для работы с пагинированными данными в приложении используется следующий подход:
+The application handles paginated data as follows:
 
-1. API запрос через сервис `getAnomalies()` возвращает объект с полями `total` и `items`
-2. Компоненты UI используют `total` для отображения общего количества записей и настройки пагинации
-3. Данные из массива `items` отображаются в компонентах таблицы или карточек
+1. The `getAnomalies()` service returns an object with `total` and `items` fields
+2. UI components use `total` to show the total number of records and to set up pagination
+3. The data in `items` is shown in table or card components
 
-## Установка и запуск
+## Installation and running
 
-1. Установка зависимостей:
+1. Install dependencies:
 ```bash
 npm install
 ```
 
-2. Запуск в режиме разработки:
+2. Run in development mode:
 ```bash
 npm run dev
 ```
 
-3. Сборка для production:
+3. Build for production:
 ```bash
 npm run build
 ```
 
-## Конфигурация
+## Configuration
 
-- **API URL**: Базовый URL API настраивается через переменную окружения `VITE_API_BASE_URL` или принимает значение по умолчанию `/api`
-- **Тема**: Настройки темы Material UI находятся в директории `src/theme/`
+- **API URL**: the base API URL is set with the `VITE_API_BASE_URL` environment variable and defaults to `/api`
+- **Theme**: Material UI theme settings are in the `src/theme/` directory
